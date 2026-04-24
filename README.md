@@ -7,5 +7,5 @@
 
 ## 📫 Contact
 
-[![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&labelColor=2d2d2d&color=2d2d2d)](https://t.me/nagi_kirima)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2d2d2d&color=2d2d2d)](mailto:kuznetsovnik1133@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&color=0d1117&labelColor=0d1117)](https://t.me/nagi_kirima)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=0d1117&labelColor=0d1117)](mailto:kuznetsovnik1133@gmail.com)
