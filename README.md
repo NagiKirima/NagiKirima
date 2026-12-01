@@ -2,7 +2,7 @@
 
 | Company | Stack | Period |
 |---------|-------|--------|
-| bit | Backend Python | 09.2024 - now |
+| bit | Lead/Backend/DevOps developer | 09.2024 - now |
 | yord.tech | FullStack Python Vue | 02.2022 - 09.2024 |
 
 ## 📫 Contact
